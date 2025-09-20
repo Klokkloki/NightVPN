@@ -1,0 +1,361 @@
+{
+  "appTitle": "NightVPN",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "connected": "Connected",
+  "@connected": {
+    "description": "Status when VPN is connected"
+  },
+  
+  "disconnected": "Disconnected",
+  "@disconnected": {
+    "description": "Status when VPN is disconnected"
+  },
+  
+  "connecting": "Connecting...",
+  "@connecting": {
+    "description": "Status when VPN is connecting"
+  },
+  
+  "selectServer": "Select Server",
+  "@selectServer": {
+    "description": "Title for server selection screen"
+  },
+  
+  "availableServers": "Available Servers",
+  "@availableServers": {
+    "description": "Title for available servers list"
+  },
+  
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "Button to view all servers"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section title"
+  },
+  
+  "speedTest": "Speed Test",
+  "@speedTest": {
+    "description": "Speed test button"
+  },
+  
+  "leakTest": "Leak Test",
+  "@leakTest": {
+    "description": "DNS leak test button"
+  },
+  
+  "changeServer": "Change Server",
+  "@changeServer": {
+    "description": "Change server button"
+  },
+  
+  "connectionStats": "Connection Stats",
+  "@connectionStats": {
+    "description": "Connection statistics title"
+  },
+  
+  "download": "Download",
+  "@download": {
+    "description": "Download data label"
+  },
+  
+  "upload": "Upload",
+  "@upload": {
+    "description": "Upload data label"
+  },
+  
+  "duration": "Duration",
+  "@duration": {
+    "description": "Connection duration label"
+  },
+  
+  "protocol": "Protocol",
+  "@protocol": {
+    "description": "VPN protocol label"
+  },
+  
+  "yourIpAddress": "Your IP Address",
+  "@yourIpAddress": {
+    "description": "IP address label"
+  },
+  
+  "connection": "Connection",
+  "@connection": {
+    "description": "Connection settings section"
+  },
+  
+  "security": "Security",
+  "@security": {
+    "description": "Security settings section"
+  },
+  
+  "app": "App",
+  "@app": {
+    "description": "App settings section"
+  },
+  
+  "advanced": "Advanced",
+  "@advanced": {
+    "description": "Advanced settings section"
+  },
+  
+  "about": "About",
+  "@about": {
+    "description": "About section"
+  },
+  
+  "preferredProtocol": "Preferred Protocol",
+  "@preferredProtocol": {
+    "description": "Preferred VPN protocol setting"
+  },
+  
+  "autoConnect": "Auto Connect",
+  "@autoConnect": {
+    "description": "Auto connect setting"
+  },
+  
+  "autoConnectDescription": "Automatically connect to VPN when app starts",
+  "@autoConnectDescription": {
+    "description": "Auto connect setting description"
+  },
+  
+  "killSwitch": "Kill Switch",
+  "@killSwitch": {
+    "description": "Kill switch setting"
+  },
+  
+  "killSwitchDescription": "Block internet if VPN disconnects",
+  "@killSwitchDescription": {
+    "description": "Kill switch setting description"
+  },
+  
+  "dnsLeakProtection": "DNS Leak Protection",
+  "@dnsLeakProtection": {
+    "description": "DNS leak protection setting"
+  },
+  
+  "dnsLeakProtectionDescription": "Prevent DNS requests from leaking",
+  "@dnsLeakProtectionDescription": {
+    "description": "DNS leak protection description"
+  },
+  
+  "useObfuscation": "Use Obfuscation",
+  "@useObfuscation": {
+    "description": "Use obfuscation setting"
+  },
+  
+  "useObfuscationDescription": "Hide VPN traffic (for bypassing DPI)",
+  "@useObfuscationDescription": {
+    "description": "Use obfuscation description"
+  },
+  
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode setting"
+  },
+  
+  "darkModeDescription": "Use dark theme",
+  "@darkModeDescription": {
+    "description": "Dark mode description"
+  },
+  
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications setting"
+  },
+  
+  "notificationsDescription": "Show connection notifications",
+  "@notificationsDescription": {
+    "description": "Notifications description"
+  },
+  
+  "showTrafficStats": "Show Traffic Stats",
+  "@showTrafficStats": {
+    "description": "Show traffic stats setting"
+  },
+  
+  "showTrafficStatsDescription": "Display connection statistics",
+  "@showTrafficStatsDescription": {
+    "description": "Show traffic stats description"
+  },
+  
+  "startOnBoot": "Start on Boot",
+  "@startOnBoot": {
+    "description": "Start on boot setting"
+  },
+  
+  "startOnBootDescription": "Launch app when device starts",
+  "@startOnBootDescription": {
+    "description": "Start on boot description"
+  },
+  
+  "connectionTimeout": "Connection Timeout",
+  "@connectionTimeout": {
+    "description": "Connection timeout setting"
+  },
+  
+  "splitTunneling": "Split Tunneling",
+  "@splitTunneling": {
+    "description": "Split tunneling setting"
+  },
+  
+  "splitTunnelingDescription": "Exclude apps from VPN",
+  "@splitTunnelingDescription": {
+    "description": "Split tunneling description"
+  },
+  
+  "version": "Version",
+  "@version": {
+    "description": "App version label"
+  },
+  
+  "build": "Build",
+  "@build": {
+    "description": "Build number label"
+  },
+  
+  "lastUpdate": "Last Update",
+  "@lastUpdate": {
+    "description": "Last update label"
+  },
+  
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy link"
+  },
+  
+  "termsOfService": "Terms of Service",
+  "@termsOfService": {
+    "description": "Terms of service link"
+  },
+  
+  "contactSupport": "Contact Support",
+  "@contactSupport": {
+    "description": "Contact support link"
+  },
+  
+  "recommended": "Recommended",
+  "@recommended": {
+    "description": "Recommended servers filter"
+  },
+  
+  "fastest": "Fastest",
+  "@fastest": {
+    "description": "Fastest servers filter"
+  },
+  
+  "premium": "Premium",
+  "@premium": {
+    "description": "Premium servers filter"
+  },
+  
+  "all": "All",
+  "@all": {
+    "description": "All servers filter"
+  },
+  
+  "premiumOnly": "Premium Only",
+  "@premiumOnly": {
+    "description": "Premium only toggle"
+  },
+  
+  "noServersFound": "No servers found",
+  "@noServersFound": {
+    "description": "No servers found message"
+  },
+  
+  "tryAdjustingFilters": "Try adjusting your filters",
+  "@tryAdjustingFilters": {
+    "description": "Try adjusting filters message"
+  },
+  
+  "testingConnectionSpeed": "Testing your connection speed...",
+  "@testingConnectionSpeed": {
+    "description": "Speed test in progress message"
+  },
+  
+  "testYourConnectionSpeed": "Test your internet connection speed",
+  "@testYourConnectionSpeed": {
+    "description": "Speed test description"
+  },
+  
+  "startTest": "Start Test",
+  "@startTest": {
+    "description": "Start test button"
+  },
+  
+  "close": "Close",
+  "@close": {
+    "description": "Close button"
+  },
+  
+  "testAgain": "Test Again",
+  "@testAgain": {
+    "description": "Test again button"
+  },
+  
+  "checkingForDnsLeaks": "Checking for DNS leaks...",
+  "@checkingForDnsLeaks": {
+    "description": "DNS leak test in progress"
+  },
+  
+  "dnsLeaksDetected": "DNS leaks detected!",
+  "@dnsLeaksDetected": {
+    "description": "DNS leaks detected message"
+  },
+  
+  "noDnsLeaksDetected": "No DNS leaks detected!",
+  "@noDnsLeaksDetected": {
+    "description": "No DNS leaks detected message"
+  },
+  
+  "dnsRequestsMayBeVisible": "Your DNS requests may be visible to your ISP.",
+  "@dnsRequestsMayBeVisible": {
+    "description": "DNS leak warning"
+  },
+  
+  "dnsRequestsProtected": "Your DNS requests are properly protected.",
+  "@dnsRequestsProtected": {
+    "description": "DNS protection confirmation"
+  },
+  
+  "ipAddressCopied": "IP address copied to clipboard",
+  "@ipAddressCopied": {
+    "description": "IP address copied message"
+  },
+  
+  "selectProtocol": "Select Protocol",
+  "@selectProtocol": {
+    "description": "Select protocol dialog title"
+  },
+  
+  "customDns": "Custom DNS",
+  "@customDns": {
+    "description": "Custom DNS setting"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+  
+  "seconds": "seconds",
+  "@seconds": {
+    "description": "Seconds unit"
+  }
+}
